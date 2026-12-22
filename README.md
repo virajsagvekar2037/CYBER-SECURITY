@@ -1,163 +1,289 @@
+<div align="center">
+
 # CYBERSECURITY AND NETWORKING LAB PORTFOLIO
 
-## PROFESSIONAL OVERVIEW
+### NETWORK ENGINEERING • TRAFFIC ANALYSIS • SECURITY LABS • PRACTICAL REPORTING
 
-This repository documents my hands-on experience in cybersecurity, network
-engineering, traffic analysis, and system security. I have completed and
-documented **20+ practical lab exercises** across Cisco Packet Tracer,
-PNETLab, Wireshark, and NirSoft.
+[![LAB PORTFOLIO](https://img.shields.io/badge/LAB-PORTFOLIO-0A66C2?style=for-the-badge)](#laboratory-portfolio)
+[![PRACTICALS](https://img.shields.io/badge/20%2B-PRACTICALS-22C55E?style=for-the-badge)](#practical-portfolio)
+[![CISCO](https://img.shields.io/badge/CISCO-PACKET%20TRACER-1BA0D7?style=for-the-badge)](#cisco-packet-tracer)
+[![PNETLAB](https://img.shields.io/badge/PNETLAB-LABS-7C3AED?style=for-the-badge)](#pnetlab)
 
-My practical work includes VLANs, inter-VLAN routing, DHCP, static and dynamic
-routing, PAT, static NAT, network address translation, switch security,
-traffic monitoring, packet analysis, and multi-LAN communication. I also study
-core cybersecurity concepts including malware, phishing, social engineering,
-spoofing, sniffing, prompt injection, SQL injection, cross-site scripting,
-exfiltration, denial-of-service attacks, and the MITRE ATT&CK framework.
+</div>
 
-All work is performed in controlled, authorized lab environments for learning,
-defensive analysis, and responsible security practice.
+---
 
-## CORE COMPETENCIES
+## PROFESSIONAL SUMMARY
 
-- Network Switching and Routing
-- VLANs and Inter-VLAN Routing
-- DHCP and IP Address Planning
-- Static, Default, and Dynamic Routing
-- Static NAT and PAT NAT
-- Router-on-a-Stick and Trunk Links
-- Multi-LAN Communication
-- Network Traffic Analysis
-- Cybersecurity Fundamentals
-- Vulnerability Assessment and Penetration Testing
-- Threat, Attack, and Security Tool Analysis
-- Technical Lab Documentation
+Cybersecurity and networking practitioner with hands-on experience across
+**switching, routing, VLAN design, DHCP, NAT, inter-VLAN communication,
+packet analysis, network security, and system-monitoring tools**.
 
-## LABORATORY INDEX
+This repository represents more than a collection of lab files. It is a
+structured technical portfolio containing **20+ practical exercises,
+configuration evidence, packet captures, PNETLab experiments, security
+analysis reports, and reusable lab documentation**.
 
-| AREA | DOCUMENTATION |
-|---|---|
-| Cisco Packet Tracer | [CISCO PACKET TRACER](CISCO%20PACKET%20TRACER/) |
-| PNETLab | [P-NET](P-NET/) |
-| Wireshark | [WIRESHARK](WIRESHARK/) |
-| NirSoft | [NIRSOFT](NIRSOFT/) |
+> I focus on understanding how networks communicate, how devices make
+> forwarding decisions, how traffic moves between segments, and how defensive
+> controls can reduce security risk.
 
-## CISCO PACKET TRACER PRACTICALS
+---
 
-| PRACTICAL | REPORT | PACKET TRACER FILE |
+## PORTFOLIO AT A GLANCE
+
+| AREA | WORK COMPLETED |
+|---|---:|
+| CISCO PACKET TRACER PRACTICALS | 9 |
+| PNETLAB PRACTICALS | 5 |
+| NETWORK TOOL LABS | 13+ |
+| REPORTS AND DOCUMENTATION | 20+ |
+| PRIMARY DOMAIN | CYBERSECURITY AND NETWORKING |
+
+---
+
+## LABORATORY PORTFOLIO
+
+```text
+CYBERSECURITY LABS
+│
+├── CISCO PACKET TRACER
+│   ├── ROUTING
+│   ├── VLANs AND INTER-VLAN ROUTING
+│   ├── DHCP
+│   ├── STATIC AND DEFAULT ROUTING
+│   └── STATIC NAT AND PAT NAT
+│
+├── PNETLAB
+│   ├── VLAN CONFIGURATION
+│   ├── DHCP WITH VLAN
+│   ├── SWITCH SECURITY
+│   └── ROUTER-BASED INTER-VLAN ROUTING
+│
+├── WIRESHARK
+│   ├── LIVE TRAFFIC CAPTURE
+│   ├── TCP AND UDP ANALYSIS
+│   ├── DNS AND HTTP INSPECTION
+│   └── ARP AND ICMP ANALYSIS
+│
+└── NIRSOFT
+    ├── NETWORK MONITORING
+    ├── OPEN-PORT ANALYSIS
+    ├── DNS QUERY INSPECTION
+    └── ADAPTER AND CONNECTIVITY CHECKS
+```
+
+---
+
+## CORE TECHNOLOGY STACK
+
+<div align="center">
+
+![Cisco Packet Tracer](https://img.shields.io/badge/CISCO-PACKET%20TRACER-1BA0D7?style=flat-square)
+![PNETLab](https://img.shields.io/badge/PNETLAB-LAB%20ENVIRONMENT-7C3AED?style=flat-square)
+![Wireshark](https://img.shields.io/badge/WIRESHARK-PACKET%20ANALYSIS-1679A7?style=flat-square)
+![NirSoft](https://img.shields.io/badge/NIRSOFT-WINDOWS%20UTILITIES-4B5563?style=flat-square)
+![Networking](https://img.shields.io/badge/NETWORKING-TCP%2FIP-0F766E?style=flat-square)
+![Security](https://img.shields.io/badge/CYBERSECURITY-DEFENSIVE%20LABS-DC2626?style=flat-square)
+
+</div>
+
+---
+
+## PRACTICAL PORTFOLIO
+
+### CISCO PACKET TRACER
+
+| LAB | PRACTICAL REPORT | SOURCE FILE |
 |---|---|---|
-| DHCP WITH VLAN | [REPORT](CISCO%20PACKET%20TRACER/DCHPWITHVLAN/REPORT.md) | [DHCPWITHVLAN.PKT](CISCO%20PACKET%20TRACER/DCHPWITHVLAN/DHCPWITHVLAN.pkt) |
-| DEFAULT ROUTING | [REPORT](CISCO%20PACKET%20TRACER/DEFAULTROUTING/REPORT.md) | [DEFAULTROUTE.PKT](CISCO%20PACKET%20TRACER/DEFAULTROUTING/DEFAULTROUTE.pkt) |
-| DHCP WITHOUT VLAN | [REPORT](CISCO%20PACKET%20TRACER/DHCPWITHOUTVLAN/REPORT.md) | [DHCPWITHOUTVLAN.PKT](CISCO%20PACKET%20TRACER/DHCPWITHOUTVLAN/DHCPWITHOUTVLAN.pkt) |
-| DYNAMIC ROUTING | [REPORT](CISCO%20PACKET%20TRACER/DYNAMICROUTING/REPORT.md) | [DYNAMICROUTING.PKT](CISCO%20PACKET%20TRACER/DYNAMICROUTING/DYNAMICROUTING.pkt) |
-| INTER-VLAN ROUTING | [REPORT](CISCO%20PACKET%20TRACER/INTERVLANROUTING/REPORT.md) | [INTERVLANROUTING.PKT](CISCO%20PACKET%20TRACER/INTERVLANROUTING/INTERVLANROUTING.pkt) |
-| MULTI-LAN COMMUNICATION | [REPORT](CISCO%20PACKET%20TRACER/MULTI%20LAN%20COMMUNICATION/REPORT.md) | [MULTILANCOMMUNICATION.PKT](CISCO%20PACKET%20TRACER/MULTI%20LAN%20COMMUNICATION/MULTILANCOMMUNICATION.pkt) |
-| PAT NAT | [REPORT](CISCO%20PACKET%20TRACER/PATNAT/REPORT.md) | [PATNAT.PKT](CISCO%20PACKET%20TRACER/PATNAT/PATNAT.pkt) |
-| STATIC NAT | [REPORT](CISCO%20PACKET%20TRACER/STATICNAT/REPORT.md) | [STATICNAT.PKT](CISCO%20PACKET%20TRACER/STATICNAT/STATICNAT.pkt) |
-| STATIC ROUTING | [REPORT](CISCO%20PACKET%20TRACER/STATICROUTING/REPORT.md) | [STATICROUTING.PKT](CISCO%20PACKET%20TRACER/STATICROUTING/STATICROUTING.pkt) |
+| **DHCP WITH VLAN** | [OPEN REPORT](CISCO%20PACKET%20TRACER/DCHPWITHVLAN/REPORT.md) | [OPEN PACKET](CISCO%20PACKET%20TRACER/DCHPWITHVLAN/DHCPWITHVLAN.pkt) |
+| **DEFAULT ROUTING** | [OPEN REPORT](CISCO%20PACKET%20TRACER/DEFAULTROUTING/REPORT.md) | [OPEN PACKET](CISCO%20PACKET%20TRACER/DEFAULTROUTING/DEFAULTROUTE.pkt) |
+| **DHCP WITHOUT VLAN** | [OPEN REPORT](CISCO%20PACKET%20TRACER/DHCPWITHOUTVLAN/REPORT.md) | [OPEN PACKET](CISCO%20PACKET%20TRACER/DHCPWITHOUTVLAN/DHCPWITHOUTVLAN.pkt) |
+| **DYNAMIC ROUTING** | [OPEN REPORT](CISCO%20PACKET%20TRACER/DYNAMICROUTING/REPORT.md) | [OPEN PACKET](CISCO%20PACKET%20TRACER/DYNAMICROUTING/DYNAMICROUTING.pkt) |
+| **INTER-VLAN ROUTING** | [OPEN REPORT](CISCO%20PACKET%20TRACER/INTERVLANROUTING/REPORT.md) | [OPEN PACKET](CISCO%20PACKET%20TRACER/INTERVLANROUTING/INTERVLANROUTING.pkt) |
+| **MULTI-LAN COMMUNICATION** | [OPEN REPORT](CISCO%20PACKET%20TRACER/MULTI%20LAN%20COMMUNICATION/REPORT.md) | [OPEN PACKET](CISCO%20PACKET%20TRACER/MULTI%20LAN%20COMMUNICATION/MULTILANCOMMUNICATION.pkt) |
+| **PAT NAT** | [OPEN REPORT](CISCO%20PACKET%20TRACER/PATNAT/REPORT.md) | [OPEN PACKET](CISCO%20PACKET%20TRACER/PATNAT/PATNAT.pkt) |
+| **STATIC NAT** | [OPEN REPORT](CISCO%20PACKET%20TRACER/STATICNAT/REPORT.md) | [OPEN PACKET](CISCO%20PACKET%20TRACER/STATICNAT/STATICNAT.pkt) |
+| **STATIC ROUTING** | [OPEN REPORT](CISCO%20PACKET%20TRACER/STATICROUTING/REPORT.md) | [OPEN PACKET](CISCO%20PACKET%20TRACER/STATICROUTING/STATICROUTING.pkt) |
 
-## PNETLAB PRACTICALS
+### PNETLAB
 
-| PRACTICAL | REPORT | LAB FILE |
+| LAB | PRACTICAL REPORT | LAB FILE |
 |---|---|---|
-| CREATING VLANS | [REPORT](P-NET/CREATING%20VLANS/REPORT.md) | [CREATINGVLANS.UNL](P-NET/CREATING%20VLANS/CREATINGVLANS.unl) |
-| DHCP WITH VLAN | [REPORT](P-NET/DHCPWITHVLAN/REPORT.md) | [DHCPWITHVLAN.UNL](P-NET/DHCPWITHVLAN/DHCPWITHVLAN.unl) |
-| DOS ON SWITCH | [REPORT](P-NET/DOS%20ON%20SWITCH/REPORT.md) | [DOSONSWITCH.UNL](P-NET/DOS%20ON%20SWITCH/DOSONSWITCH.unl) |
-| INTER-VLAN ROUTING USING TRUNK PORT | [REPORT](P-NET/INTER%20VLAN%20ROUTING%20USING%20TRUNK%20PORT/REPORT.md) | [INTERVLANROUTINGUSINGTRUNKPORT.UNL](P-NET/INTER%20VLAN%20ROUTING%20USING%20TRUNK%20PORT/INTERVLANROUTINGUSINGTRUNKPORT.unl) |
-| INTER-VLAN ROUTING WITHOUT TRUNK | [REPORT](P-NET/INTERVLANROUTINGWITHOUTTRUNK/REPORT.md) | [INTERVLANROUTINGWITHOUTTRUNK.UNL](P-NET/INTERVLANROUTINGWITHOUTTRUNK/INTERVLANROUTINGWITHOUTTRUNK.unl) |
+| **CREATING VLANS** | [OPEN REPORT](P-NET/CREATING%20VLANS/REPORT.md) | [OPEN LAB](P-NET/CREATING%20VLANS/CREATINGVLANS.unl) |
+| **DHCP WITH VLAN** | [OPEN REPORT](P-NET/DHCPWITHVLAN/REPORT.md) | [OPEN LAB](P-NET/DHCPWITHVLAN/DHCPWITHVLAN.unl) |
+| **DOS ON SWITCH** | [OPEN REPORT](P-NET/DOS%20ON%20SWITCH/REPORT.md) | [OPEN LAB](P-NET/DOS%20ON%20SWITCH/DOSONSWITCH.unl) |
+| **INTER-VLAN ROUTING USING TRUNK** | [OPEN REPORT](P-NET/INTER%20VLAN%20ROUTING%20USING%20TRUNK%20PORT/REPORT.md) | [OPEN LAB](P-NET/INTER%20VLAN%20ROUTING%20USING%20TRUNK%20PORT/INTERVLANROUTINGUSINGTRUNKPORT.unl) |
+| **INTER-VLAN ROUTING WITHOUT TRUNK** | [OPEN REPORT](P-NET/INTERVLANROUTINGWITHOUTTRUNK/REPORT.md) | [OPEN LAB](P-NET/INTERVLANROUTINGWITHOUTTRUNK/INTERVLANROUTINGWITHOUTTRUNK.unl) |
 
-## TRAFFIC AND SECURITY TOOLS
+---
+
+## NETWORK AND SECURITY TOOLKIT
 
 ### WIRESHARK
 
-[WIRESHARK PRACTICAL REPORT](WIRESHARK/README.md)
+Wireshark practical work includes protocol-level packet inspection and
+network behavior analysis.
 
-[WIRESHARK PRACTICAL REPORT FILE](WIRESHARK/WIRESHARKPRACTICALREPORT.docx)
+- **OPEN:** [WIRESHARK PRACTICAL REPORT](WIRESHARK/README.md)
+- **DOWNLOAD:** [WIRESHARK PRACTICAL DOCUMENT](WIRESHARK/WIRESHARKPRACTICALREPORT.docx)
 
-Covered topics include live traffic capture, DNS, TCP, HTTP, ICMP, ARP,
-UDP, packet headers, display filters, source and destination addressing,
-and network protocol inspection.
+**ANALYSIS COVERAGE**
+
+`LIVE TRAFFIC` · `DNS` · `TCP` · `UDP` · `HTTP` · `ICMP` · `ARP`
+`DISPLAY FILTERS` · `MAC ADDRESSES` · `IP ADDRESSES` · `PACKET HEADERS`
 
 ### NIRSOFT
 
-[NIRSOFT TOOL DOCUMENTATION](NIRSOFT/README.md)
+- **OPEN:** [NIRSOFT TOOL DOCUMENTATION](NIRSOFT/README.md)
+- **OPEN:** [TASK PERFORMANCE REPORT](NIRSOFT/TASKPERFORM.md)
 
-[TASK PERFORMANCE REPORT](NIRSOFT/TASKPERFORM.md)
+**MONITORING COVERAGE**
 
-The repository includes Windows network utilities for monitoring active
-connections, open ports, DNS queries, network adapters, traffic, and connectivity.
+`NETWORK WATCHER` · `CURRPORTS` · `TRAFFIC VIEW` · `DNS QUERY SNIFFER`
+`ADAPTER WATCH` · `PING INFO VIEW`
 
-## CYBERSECURITY KNOWLEDGE BASE
+---
 
-- VIRUSES AND MALWARE
-- TYPES OF HACKING AND SECURITY TOOLS
-- VULNERABILITY ASSESSMENT AND PENETRATION TESTING
-- NMAP, ZMAP, AND KNOCKKNOCK
-- STEGANOGRAPHY
-- SPOOFING, SNOOPING, AND SNIFFING
-- ARP, IP, AND MAC SPOOFING
-- DATA EXFILTRATION
-- VULNERABILITY MANAGEMENT
-- PHISHING AND SOCIAL ENGINEERING
-- BRUTE-FORCE ATTACKS
-- DHCP ATTACKS
-- SQL INJECTION
-- DOS AND DDOS ATTACKS
-- URL MANIPULATION
-- CROSS-SITE SCRIPTING
-- MAN-IN-THE-MIDDLE ATTACKS
-- MITRE ATT&CK
-- COOKIE HIJACKING
-- PROMPT INJECTION
+## CYBERSECURITY KNOWLEDGE MATRIX
 
-## PNETLAB VIRTUALIZATION SETUP
+| DOMAIN | PRACTICAL AND THEORETICAL KNOWLEDGE |
+|---|---|
+| THREAT TYPES | Viruses, malware, vulnerability classes, payload behavior |
+| OFFENSIVE METHODS | VAPT, penetration testing, brute force, SQL injection, XSS |
+| SOCIAL ATTACKS | Phishing, social engineering, cookie hijacking |
+| NETWORK ATTACKS | Spoofing, snooping, sniffing, ARP/IP/MAC spoofing |
+| APPLICATION ATTACKS | URL manipulation, prompt injection, cross-site scripting |
+| AVAILABILITY ATTACKS | DOS, DDOS, traffic flooding |
+| DATA RISK | Exfiltration, credential exposure, steganography |
+| SECURITY FRAMEWORKS | MITRE ATT&CK, threat mapping, defensive controls |
+| SECURITY TOOLS | Nmap, Zmap, KnockKnock, Wireshark, NirSoft utilities |
+| NETWORK DEFENSE | Segmentation, routing, NAT, monitoring, filtering, least privilege |
 
-For basic PNETLab exercises using standard switches, routers, and PCs,
-nested virtualization is generally not required.
+---
 
-If VMware reports a virtualization error:
+## TECHNICAL CAPABILITIES
+
+```text
+NETWORK DESIGN       ████████████████████  ADVANCED LAB PRACTICE
+SWITCHING            ████████████████████  ADVANCED LAB PRACTICE
+ROUTING              ████████████████████  ADVANCED LAB PRACTICE
+VLAN DESIGN          ██████████████████    STRONG PRACTICAL EXPERIENCE
+DHCP                 ██████████████████    STRONG PRACTICAL EXPERIENCE
+NAT AND PAT          ██████████████████    STRONG PRACTICAL EXPERIENCE
+PACKET ANALYSIS      █████████████████     PRACTICAL EXPERIENCE
+CYBERSECURITY THEORY █████████████████     PRACTICAL EXPERIENCE
+TECHNICAL REPORTING  ██████████████████    PROFESSIONAL DOCUMENTATION
+```
+
+> Skill levels reflect practical laboratory experience and continuing study.
+
+---
+
+## LAB WORKFLOW
+
+```mermaid
+flowchart LR
+    A[NETWORK REQUIREMENT] --> B[NETWORK TOPOLOGY]
+    B --> C[CISCO OR PNETLAB CONFIGURATION]
+    C --> D[IP ADDRESS AND ROUTE VERIFICATION]
+    D --> E[CONNECTIVITY TESTING]
+    E --> F[PACKET AND TRAFFIC ANALYSIS]
+    F --> G[TECHNICAL REPORT AND CONCLUSION]
+```
+
+---
+
+## PNETLAB VIRTUALIZATION GUIDE
+
+For basic PNETLab work with standard switches, routers, and PCs, nested
+virtualization is generally not required.
+
+**WHEN VIRTUALIZATION CAUSES AN ERROR**
 
 1. Shut down the PNETLab virtual machine.
 2. Open the VMware virtual machine settings.
-3. Disable the nested virtualization or virtualized CPU option.
-4. Restart the virtual machine.
-5. Verify the PNETLab appliances and network links before starting the lab.
+3. Disable the virtualization or virtualized CPU option.
+4. Start the virtual machine again.
+5. Verify the basic switch, router, and PC nodes.
+6. Continue with the PNETLab practical.
 
-Advanced appliance images may require nested virtualization depending on
-the operating system and vendor requirements.
+Advanced vendor appliances may require nested virtualization based on their
+own system requirements.
 
-## PRACTICAL REPORT FORMAT
+---
 
-Every Cisco Packet Tracer and PNETLab report follows a consistent structure:
+## PROFESSIONAL LAB REPORT STANDARD
 
-1. **PRACTICAL NUMBER AND TITLE**
-2. **REQUIREMENTS**
-3. **RESULT**
-4. **CONCLUSION**
+Every Cisco Packet Tracer and PNETLab practical uses a consistent report
+format:
 
-This format keeps the practical records clear, reproducible, and suitable
-for technical evaluation.
+### A. PRACTICAL NUMBER AND TITLE
+
+Clear identification of the topology and technology under test.
+
+### B. REQUIREMENTS
+
+Devices, cables, software, addressing, and configuration components.
+
+### C. RESULT
+
+Observed behavior, successful communication, learned routes, addressing,
+translation behavior, or packet analysis outcomes.
+
+### D. CONCLUSION
+
+Technical understanding gained, configuration impact, and practical
+limitations or verification notes.
+
+---
 
 ## PROFESSIONAL EXPERIENCE FOCUS
 
-Through these labs, I have developed practical experience in:
+- Designing structured network topologies
+- Configuring VLANs and trunk relationships
+- Implementing DHCP and IP address planning
+- Building static and dynamic routing environments
+- Understanding NAT and PAT address translation
+- Testing multi-LAN and inter-VLAN communication
+- Monitoring network traffic and protocol behavior
+- Investigating spoofing, sniffing, injection, and exfiltration concepts
+- Writing clear, evidence-based technical reports
+- Applying security thinking in authorized environments
 
-- Translating network requirements into logical configurations
-- Identifying routing, switching, DHCP, VLAN, and NAT issues
-- Verifying connectivity and network behavior
-- Reading network traffic and protocol information
-- Documenting configuration steps and outcomes
-- Using security tools responsibly in authorized environments
-- Applying defensive thinking to real-world attack concepts
+---
 
-## LEARNING OBJECTIVE
+## RESPONSIBLE SECURITY PRACTICE
 
-To build a strong foundation in networking and cybersecurity by combining
-theory, hands-on configuration, packet analysis, practical reporting, and
-responsible security research.
+All tools and techniques documented in this repository are used only for
+authorized training, controlled laboratories, defensive analysis, and
+educational purposes.
 
-## SECURITY AND ETHICS
+No technique is presented for unauthorized access, disruption, exploitation,
+or harm. The goal is to understand attack surfaces and improve network
+visibility, configuration quality, and defensive controls.
 
-Cybersecurity tools and techniques are used only for authorized laboratory
-testing, learning, and defensive purposes. Unauthorized access, service
-disruption, or malicious use of security tools is outside the scope of this
-project.
+---
+
+## LEARNING DIRECTION
+
+The next stage of practical development focuses on:
+
+- Advanced routing protocols
+- Firewall and access control configuration
+- VPN and secure remote connectivity
+- Endpoint and network monitoring
+- SIEM fundamentals
+- Vulnerability scanning and reporting
+- Packet-level incident investigation
+- SOC analyst workflows
+
+---
+
+<div align="center">
+
+**BUILDING PRACTICAL NETWORK AND CYBERSECURITY EXPERIENCE**
+
+**CONFIGURE • TEST • ANALYZE • DOCUMENT • IMPROVE**
+
+</div>
