@@ -8,12 +8,14 @@
 [![PRACTICALS](https://img.shields.io/badge/20%2B-PRACTICALS-22C55E?style=for-the-badge)](#practical-portfolio)
 [![CISCO](https://img.shields.io/badge/CISCO-PACKET%20TRACER-1BA0D7?style=for-the-badge)](#cisco-packet-tracer)
 [![PNETLAB](https://img.shields.io/badge/PNETLAB-LABS-7C3AED?style=for-the-badge)](#pnetlab)
+[![WIRESHARK](https://img.shields.io/badge/WIRESHARK-PACKET%20ANALYSIS-1679A7?style=for-the-badge)](#wireshark)
+[![NIRSOFT](https://img.shields.io/badge/NIRSOFT-NETWORK%20TOOLS-F97316?style=for-the-badge)](#nirsoft)
 
 </div>
 
 ---
 
-## PROFESSIONAL SUMMARY
+## 🌐 PROFESSIONAL SUMMARY
 
 Cybersecurity and networking practitioner with hands-on experience across
 **switching, routing, VLAN design, DHCP, NAT, inter-VLAN communication,
@@ -30,7 +32,18 @@ analysis reports, and reusable lab documentation**.
 
 ---
 
-## 20-DAY INTENSIVE LEARNING JOURNEY
+<div align="center">
+
+| 🔵 NETWORKING | 🟣 LAB AUTOMATION | 🦈 TRAFFIC ANALYSIS | 🛡️ CYBERSECURITY |
+|:---:|:---:|:---:|:---:|
+| Routing and switching | Cisco and PNETLab | Wireshark packet study | Threat and defense concepts |
+| VLAN and DHCP design | Practical topologies | Protocol inspection | VAPT and security tools |
+
+</div>
+
+---
+
+## 🎯 20-DAY INTENSIVE LEARNING JOURNEY
 
 This portfolio reflects a focused **20-day cybersecurity and networking
 learning experience** built around theory, practical configuration,
@@ -50,7 +63,7 @@ verification, traffic analysis, and technical documentation.
 
 ---
 
-## WHAT THE 20-DAY JOURNEY DEVELOPED
+## 🚀 WHAT THE 20-DAY JOURNEY DEVELOPED
 
 - **NETWORK FOUNDATION:** Understanding IP addressing, cables, gateways,
   routers, switches, VLANs, and packet forwarding
@@ -70,7 +83,7 @@ verification, traffic analysis, and technical documentation.
 
 ---
 
-## 20-DAY ROADMAP SUMMARY
+## 🗺️ 20-DAY ROADMAP SUMMARY
 
 ```text
 FOUNDATION
@@ -105,7 +118,7 @@ TOOLS AND DOCUMENTATION
 └── PROFESSIONAL PORTFOLIO ORGANIZATION
 ```
 
-## PORTFOLIO AT A GLANCE
+## 📊 PORTFOLIO AT A GLANCE
 
 | AREA | WORK COMPLETED |
 |---|---:|
@@ -117,7 +130,7 @@ TOOLS AND DOCUMENTATION
 
 ---
 
-## LABORATORY PORTFOLIO
+## 🧭 LABORATORY PORTFOLIO
 
 ```text
 CYBERSECURITY LABS
@@ -150,7 +163,7 @@ CYBERSECURITY LABS
 
 ---
 
-## CORE TECHNOLOGY STACK
+## 🛠️ CORE TECHNOLOGY STACK
 
 <div align="center">
 
@@ -165,9 +178,9 @@ CYBERSECURITY LABS
 
 ---
 
-## PRACTICAL PORTFOLIO
+## 🧪 PRACTICAL PORTFOLIO
 
-### CISCO PACKET TRACER
+### 🔵 CISCO PACKET TRACER
 
 | LAB | PRACTICAL REPORT | SOURCE FILE |
 |---|---|---|
@@ -181,7 +194,7 @@ CYBERSECURITY LABS
 | **STATIC NAT** | [OPEN REPORT](CISCO%20PACKET%20TRACER/STATICNAT/REPORT.md) | [OPEN PACKET](CISCO%20PACKET%20TRACER/STATICNAT/STATICNAT.pkt) |
 | **STATIC ROUTING** | [OPEN REPORT](CISCO%20PACKET%20TRACER/STATICROUTING/REPORT.md) | [OPEN PACKET](CISCO%20PACKET%20TRACER/STATICROUTING/STATICROUTING.pkt) |
 
-### PNETLAB
+### 🟣 PNETLAB
 
 | LAB | PRACTICAL REPORT | LAB FILE |
 |---|---|---|
@@ -193,9 +206,9 @@ CYBERSECURITY LABS
 
 ---
 
-## NETWORK AND SECURITY TOOLKIT
+## 🔐 NETWORK AND SECURITY TOOLKIT
 
-### WIRESHARK
+### 🦈 WIRESHARK
 
 Wireshark practical work includes protocol-level packet inspection and
 network behavior analysis.
@@ -208,7 +221,7 @@ network behavior analysis.
 `LIVE TRAFFIC` · `DNS` · `TCP` · `UDP` · `HTTP` · `ICMP` · `ARP`
 `DISPLAY FILTERS` · `MAC ADDRESSES` · `IP ADDRESSES` · `PACKET HEADERS`
 
-### NIRSOFT
+### 🧰 NIRSOFT
 
 - **OPEN:** [NIRSOFT TOOL DOCUMENTATION](NIRSOFT/README.md)
 - **OPEN:** [TASK PERFORMANCE REPORT](NIRSOFT/TASKPERFORM.md)
@@ -220,7 +233,7 @@ network behavior analysis.
 
 ---
 
-## CYBERSECURITY KNOWLEDGE MATRIX
+## 🛡️ CYBERSECURITY KNOWLEDGE MATRIX
 
 | DOMAIN | PRACTICAL AND THEORETICAL KNOWLEDGE |
 |---|---|
@@ -237,7 +250,7 @@ network behavior analysis.
 
 ---
 
-## TECHNICAL CAPABILITIES
+## 📈 TECHNICAL CAPABILITIES
 
 ```text
 NETWORK DESIGN       ████████████████████  ADVANCED LAB PRACTICE
@@ -255,7 +268,7 @@ TECHNICAL REPORTING  ██████████████████    P
 
 ---
 
-## LAB WORKFLOW
+## 🔄 LAB WORKFLOW
 
 ```mermaid
 flowchart LR
@@ -269,7 +282,7 @@ flowchart LR
 
 ---
 
-## PNETLAB VIRTUALIZATION GUIDE
+## 💻 PNETLAB VIRTUALIZATION GUIDE
 
 For basic PNETLab work with standard switches, routers, and PCs, nested
 virtualization is generally not required.
@@ -288,7 +301,7 @@ own system requirements.
 
 ---
 
-## PROFESSIONAL LAB REPORT STANDARD
+## 📝 PROFESSIONAL LAB REPORT STANDARD
 
 Every Cisco Packet Tracer and PNETLab practical uses a consistent report
 format:
@@ -313,7 +326,7 @@ limitations or verification notes.
 
 ---
 
-## PROFESSIONAL EXPERIENCE FOCUS
+## 💼 PROFESSIONAL EXPERIENCE FOCUS
 
 - Designing structured network topologies
 - Configuring VLANs and trunk relationships
@@ -328,7 +341,7 @@ limitations or verification notes.
 
 ---
 
-## RESPONSIBLE SECURITY PRACTICE
+## ⚖️ RESPONSIBLE SECURITY PRACTICE
 
 All tools and techniques documented in this repository are used only for
 authorized training, controlled laboratories, defensive analysis, and
@@ -340,7 +353,7 @@ visibility, configuration quality, and defensive controls.
 
 ---
 
-## LEARNING DIRECTION
+## 🔭 LEARNING DIRECTION
 
 The next stage of practical development focuses on:
 
