@@ -1,8 +1,8 @@
-# Practical 01 – DHCP with VLAN
+# DHCP WITH VLAN
 
 ## A. Practical Number and Title
 
-**Practical 01 – DHCP with VLAN**
+**DHCP WITH VLAN**
 
 ## B. Requirements
 
@@ -13,7 +13,7 @@
 - PCs
 - Copper straight-through cables
 - DHCP configuration
-- Packet Tracer file: `DHCPwithVLAN.pkt`
+- Packet Tracer file: `DHCPWITHVLAN.pkt`
 
 ## C. Result
 

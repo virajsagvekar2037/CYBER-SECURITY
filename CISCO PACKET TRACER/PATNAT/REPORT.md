@@ -1,8 +1,8 @@
-# Practical 07 – PAT NAT
+# PAT NAT
 
 ## A. Practical Number and Title
 
-**Practical 07 – PAT NAT**
+**PAT NAT**
 
 ## B. Requirements
 

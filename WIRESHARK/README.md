@@ -28,7 +28,7 @@ This repository contains my Wireshark practical report documenting network traff
 - Analyzing IP and MAC address communication.
 
 ## Repository Contents
-- `Wireshark_Practical_Report.docx` – Complete practical report with observations and screenshots.
+- `WIRESHARKPRACTICALREPORT.docx` – Complete practical report with observations and screenshots.
 
 ## Disclaimer
 This project is created for educational purposes and network analysis practice. All captured traffic was from authorized lab activities, and sensitive local IP and MAC addresses have been redacted.

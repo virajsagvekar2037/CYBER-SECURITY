@@ -1,8 +1,8 @@
-# Practical 05 – Inter-VLAN Routing
+# INTER-VLAN ROUTING
 
 ## A. Practical Number and Title
 
-**Practical 05 – Inter-VLAN Routing**
+**INTER-VLAN ROUTING**
 
 ## B. Requirements
 
@@ -13,7 +13,7 @@
 - Copper straight-through cables
 - VLAN configuration
 - Inter-VLAN routing configuration
-- Packet Tracer file: `interVLNrouting.pkt`
+- Packet Tracer file: `INTERVLANROUTING.pkt`
 
 ## C. Result
 

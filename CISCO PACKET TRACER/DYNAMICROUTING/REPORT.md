@@ -1,8 +1,8 @@
-# Practical 04 – Dynamic Routing
+# DYNAMIC ROUTING
 
 ## A. Practical Number and Title
 
-**Practical 04 – Dynamic Routing**
+**DYNAMIC ROUTING**
 
 ## B. Requirements
 
@@ -13,7 +13,7 @@
 - Copper Ethernet cables
 - Serial or Ethernet inter-router links
 - Dynamic routing protocol configuration
-- Packet Tracer file: `DynamicRouting.pkt`
+- Packet Tracer file: `DYNAMICROUTING.pkt`
 
 ## C. Result
 

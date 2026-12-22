@@ -1,8 +1,8 @@
-# Practical 09 – Static Routing
+# STATIC ROUTING
 
 ## A. Practical Number and Title
 
-**Practical 09 – Static Routing**
+**STATIC ROUTING**
 
 ## B. Requirements
 
@@ -13,7 +13,7 @@
 - Copper Ethernet and serial cables
 - IP addressing
 - Static route configuration
-- Packet Tracer files: `StaticRouting.pkt` and `StaticRouting2.pkt`
+- Packet Tracer files: `STATICROUTING.pkt` and `STATICROUTINGALT.pkt`
 
 ## C. Result
 

@@ -3,17 +3,15 @@
 
 Reports generated from nine `.pkt` files (Packet Tracer 9.0.1.0858 and 8.2.2.0400). Each folder has a `REPORT.md` and a copy of its source `.pkt`.
 
-| # | Practical | Topic | Report | Source file |
-|---|---|---|---|---|
-| 01 | Static Routing | 6 routers, 4 LANs, | [REPORT](practical-01-static-routing/REPORT.md) | `1_Static_Routing.pkt` |
-| 02 | Default Routing | 2 routers, default routes | [REPORT](practical-02-default-routing/REPORT.md) | `2_Default_Routing.pkt` |
-| 03 | Inter-VLAN Routing | Router-on-a-stick, 3 VLANs | [REPORT](practical-03-inter-vlan-routing/REPORT.md) | `3_Inter_VLAN.pkt` |
-| 04 | Static and Default Routing | Hub-and-spoke over serial links | [REPORT](practical-04-static-and-default-routing/REPORT.md) | `4_Static_Default_Routing.pkt` |
-| 05 | Routing Without Trunk | One router port per VLAN | [REPORT](practical-05-routing-without-trunk/REPORT.md) | `5_Routing_Without_Trunk.pkt` |
-| 06 | DHCP With LAN | Router DHCP over VLANs + trunk | [REPORT](practical-06-dhcp-with-lan/REPORT.md) | `6_DHCP_With_LAN.pkt` |
-| 07 | DHCP Without VLAN | Router DHCP, single LAN | [REPORT](practical-07-dhcp-without-vlan/REPORT.md) | `7_DHCP_Winout_VLAN.pkt` |
-| 08 | Static NAT | One-to-one NAT | [REPORT](practical-08-static-nat/REPORT.md) | `8_Static_NAT.pkt` |
-| 09 | PAT NAT | NAT overload | [REPORT](practical-09-pat-nat/REPORT.md) | `9_Pat_NAT.pkt` |
+| Practical | Topic | Report | Source file |
+|---|---|---|---|
+| STATIC ROUTING | Routers and LAN routing | [REPORT](CISCO%20PACKET%20TRACER/STATICROUTING/REPORT.md) | `STATICROUTING.pkt` |
+| DEFAULT ROUTING | Routers and default routes | [REPORT](CISCO%20PACKET%20TRACER/DEFAULTROUTING/REPORT.md) | `DEFAULTROUTE.pkt` |
+| INTER-VLAN ROUTING | Router-on-a-stick | [REPORT](CISCO%20PACKET%20TRACER/INTERVLANROUTING/REPORT.md) | `INTERVLANROUTING.pkt` |
+| DHCP WITH VLAN | Router DHCP and VLAN trunk | [REPORT](CISCO%20PACKET%20TRACER/DCHPWITHVLAN/REPORT.md) | `DHCPWITHVLAN.pkt` |
+| DHCP WITHOUT VLAN | Router DHCP on one LAN | [REPORT](CISCO%20PACKET%20TRACER/DHCPWITHOUTVLAN/REPORT.md) | `DHCPWITHOUTVLAN.pkt` |
+| STATIC NAT | One-to-one NAT | [REPORT](CISCO%20PACKET%20TRACER/STATICNAT/REPORT.md) | `STATICNAT.pkt` |
+| PAT NAT | NAT overload | [REPORT](CISCO%20PACKET%20TRACER/PATNAT/REPORT.md) | `PATNAT.pkt` |
 
 ## How these reports were produced
 
@@ -23,10 +21,9 @@ Reports generated from nine `.pkt` files (Packet Tracer 9.0.1.0858 and 8.2.2.040
 
 ## Things to check before submitting
 
-1. **Practical 01** is named "Static Routing" but contains OSPF and no static routes.
-2. **Practical 02** has addressing/cabling mismatches in the saved state (Router1 IPs swapped relative to cables, PC0 on 198.162.1.x, stale 172.16.1.8 default route). See its Result section and corrected plan.
-3. **Practicals 06–08** carry leftover history from earlier experiments; the reports use only the final saved configuration.
-4. **Practical 04**: confirm which serial end is DCE.
+1. Confirm the dynamic routing behavior in the DYNAMIC ROUTING practical.
+2. Confirm routing and addressing consistency before submitting the DEFAULT ROUTING practical.
+3. Confirm cable types and serial DCE/DTE roles in the STATIC ROUTING practical.
 
 # Wireshark Network Traffic Analysis
 
@@ -58,7 +55,7 @@ This repository contains my Wireshark practical report documenting network traff
 - Analyzing IP and MAC address communication.
 
 ## Repository Contents
-- `Wireshark_Practical_Report.docx` – Complete practical report with observations and screenshots.
+- `WIRESHARKPRACTICALREPORT.docx` – Complete practical report with observations and screenshots.
 
 ## Disclaimer
 This project is created for educational purposes and network analysis practice. All captured traffic was from authorized lab activities, and sensitive local IP and MAC addresses have been redacted.

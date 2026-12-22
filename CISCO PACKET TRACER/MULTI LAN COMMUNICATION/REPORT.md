@@ -1,8 +1,8 @@
-# Practical 06 – Multi-LAN Communication
+# MULTI-LAN COMMUNICATION
 
 ## A. Practical Number and Title
 
-**Practical 06 – Multi-LAN Communication**
+**MULTI-LAN COMMUNICATION**
 
 ## B. Requirements
 
@@ -13,7 +13,7 @@
 - Copper Ethernet cables
 - IP addressing
 - Routing configuration
-- Packet Tracer file: `multiLANCommunication.pkt`
+- Packet Tracer file: `MULTILANCOMMUNICATION.pkt`
 
 ## C. Result
 

@@ -17,7 +17,7 @@ I performed these activities on my own Wi-Fi network and explored connected devi
 
 ## 3. Practical Implementation (Step by Step)
 
-### Practical 1: Wireless Network Watcher
+### Wireless Network Watcher
 
 **Aim:** To identify devices connected to the local Wi-Fi network.
 
@@ -32,7 +32,7 @@ I performed these activities on my own Wi-Fi network and explored connected devi
 
 **Learning Outcome:** Understood how to discover devices connected to a local network.
 
-### Practical 2: CurrPorts
+### CurrPorts
 
 **Aim:** To identify open ports, active connections, and the applications using them.
 
@@ -53,7 +53,7 @@ I performed these activities on my own Wi-Fi network and explored connected devi
 
 **Learning Outcome:** Understood how applications communicate through ports and how to identify active network connections.
 
-### Practical 3: NetworkTrafficView
+### NetworkTrafficView
 
 **Aim:** To capture and monitor network traffic.
 
@@ -75,7 +75,7 @@ I performed these activities on my own Wi-Fi network and explored connected devi
 
 **Learning Outcome:** Understood how network packets travel between devices and external servers.
 
-### Practical 4: DNSQuerySniffer
+### DNSQuerySniffer
 
 **Aim:** To monitor DNS queries and responses.
 
@@ -101,7 +101,7 @@ I performed these activities on my own Wi-Fi network and explored connected devi
 
 **Learning Outcome:** Understood how DNS converts domain names into IP addresses and how DNS requests and responses can be monitored.
 
-### Practical 5: AdapterWatch
+### AdapterWatch
 
 **Aim:** To examine network adapter information and statistics.
 
@@ -124,7 +124,7 @@ I performed these activities on my own Wi-Fi network and explored connected devi
 
 **Learning Outcome:** Understood network adapter configuration, interface status, and data transfer statistics.
 
-### Practical 6: PingInfoView
+### PingInfoView
 
 **Aim:** To test network connectivity and observe response times.
 

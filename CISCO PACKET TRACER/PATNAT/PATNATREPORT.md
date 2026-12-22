@@ -1,10 +1,10 @@
-# Practical 09 – PAT (NAT Overload)
+# PAT (NAT OVERLOAD)
 
-> Source file: `9_Pat_NAT.pkt` (Packet Tracer 9.0.1.0858)
+> Source file: `PATNAT.pkt` (Packet Tracer)
 
 ## A. Practical Number and Title
 
-**Practical 09 – PAT NAT** – Port Address Translation (NAT overload): many private hosts share the single address on Router1's outside interface (200.1.1.1) to reach a server beyond Router0.
+**PAT NAT** – Port Address Translation (NAT overload): many private hosts share the single address on Router1's outside interface (200.1.1.1) to reach a server beyond Router0.
 
 ## B. Requirements
 
@@ -100,4 +100,4 @@ The history shows a first attempt at addressing Router0 Gi0/0/1 as 8.8.8.1/24, l
 
 ## D. Conclusion
 
-PAT (NAT overload) lets many private hosts share **one public address**, with the router distinguishing sessions by source port. Required pieces: inside/outside interface roles, an ACL defining which inside addresses may be translated, a default route to the outside, and the `overload` keyword on `ip nat inside source list ... interface ...`. Compared with static NAT (Practical 08), PAT conserves public addresses but does not provide a fixed inbound mapping to any single host.
+PAT (NAT overload) lets many private hosts share **one public address**, with the router distinguishing sessions by source port. Required pieces: inside/outside interface roles, an ACL defining which inside addresses may be translated, a default route to the outside, and the `overload` keyword on `ip nat inside source list ... interface ...`. Compared with static NAT, PAT conserves public addresses but does not provide a fixed inbound mapping to any single host.

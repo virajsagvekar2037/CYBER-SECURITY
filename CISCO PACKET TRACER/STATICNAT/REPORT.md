@@ -1,8 +1,8 @@
-# Practical 08 – Static NAT
+# STATIC NAT
 
 ## A. Practical Number and Title
 
-**Practical 08 – Static NAT**
+**STATIC NAT**
 
 ## B. Requirements
 
@@ -13,7 +13,7 @@
 - Switches
 - Copper Ethernet cables
 - One-to-one Static NAT configuration
-- Packet Tracer file: `StaticNAT.pkt`
+- Packet Tracer file: `STATICNAT.pkt`
 
 ## C. Result
 

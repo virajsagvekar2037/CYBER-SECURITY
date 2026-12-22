@@ -1,8 +1,8 @@
-# Practical 02 – Default Routing
+# DEFAULT ROUTING
 
 ## A. Practical Number and Title
 
-**Practical 02 – Default Routing**
+**DEFAULT ROUTING**
 
 ## B. Requirements
 
@@ -12,7 +12,7 @@
 - Copper cables
 - Serial or Ethernet cables
 - Default route configuration
-- Packet Tracer file: `Default_route.pkt`
+- Packet Tracer file: `DEFAULTROUTE.pkt`
 
 ## C. Result
 
