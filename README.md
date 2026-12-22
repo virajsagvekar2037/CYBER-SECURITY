@@ -30,6 +30,81 @@ analysis reports, and reusable lab documentation**.
 
 ---
 
+## 20-DAY INTENSIVE LEARNING JOURNEY
+
+This portfolio reflects a focused **20-day cybersecurity and networking
+learning experience** built around theory, practical configuration,
+verification, traffic analysis, and technical documentation.
+
+| PERIOD | LEARNING ROADMAP | PRACTICAL EXPERIENCE |
+|---|---|---|
+| **DAYS 1–4** | Computer networks, TCP/IP, addressing, devices, cabling, and packet flow | Understanding LAN, WAN, routers, switches, PCs, and network communication |
+| **DAYS 5–7** | Cisco Packet Tracer fundamentals and basic device configuration | Building LAN topologies and testing connectivity |
+| **DAYS 8–10** | VLANs, switch segmentation, trunking, and inter-VLAN routing | Configuring VLAN networks and router-on-a-stick environments |
+| **DAYS 11–12** | DHCP, static routing, default routing, and dynamic routing | Assigning addresses and configuring route selection |
+| **DAYS 13–14** | Static NAT and PAT NAT | Creating address translations and testing host connectivity |
+| **DAYS 15–16** | PNETLab switch and router practice | Recreating networking labs and using routed network topologies |
+| **DAYS 17–18** | Wireshark and NirSoft practical analysis | Capturing packets, inspecting protocols, and reviewing network tools |
+| **DAY 19** | Cybersecurity threat concepts and security terminology | Studying malware, phishing, spoofing, sniffing, injection, and exfiltration |
+| **DAY 20** | Report writing and portfolio completion | Documenting requirements, results, conclusions, and practical evidence |
+
+---
+
+## WHAT THE 20-DAY JOURNEY DEVELOPED
+
+- **NETWORK FOUNDATION:** Understanding IP addressing, cables, gateways,
+  routers, switches, VLANs, and packet forwarding
+- **ROUTING SKILLS:** Practicing static routes, default routes, dynamic
+  routing concepts, and multi-network communication
+- **SWITCHING SKILLS:** Creating VLANs, assigning ports, configuring trunk
+  links, and implementing inter-VLAN communication
+- **SERVICE CONFIGURATION:** Configuring DHCP and understanding address
+  allocation in segmented networks
+- **NAT UNDERSTANDING:** Applying static NAT and PAT NAT in controlled lab
+  environments
+- **TRAFFIC ANALYSIS:** Inspecting DNS, TCP, UDP, HTTP, ICMP, and ARP traffic
+  with Wireshark
+- **SECURITY AWARENESS:** Recognizing network, web, social, and system threats
+- **TECHNICAL DOCUMENTATION:** Writing clear requirements, observed results,
+  conclusions, and responsible security notes
+
+---
+
+## 20-DAY ROADMAP SUMMARY
+
+```text
+FOUNDATION
+├── NETWORK BASICS
+├── IP ADDRESSING
+├── TCP/IP AND PACKET FLOW
+└── ROUTER AND SWITCH FUNDAMENTALS
+
+CISCO NETWORK LABS
+├── DHCP
+├── STATIC AND DEFAULT ROUTING
+├── DYNAMIC ROUTING
+├── VLAN AND INTER-VLAN ROUTING
+└── STATIC NAT AND PAT NAT
+
+PNETLAB PRACTICE
+├── VLAN CREATION
+├── DHCP WITH VLAN
+├── SWITCH SECURITY
+└── ROUTING WITH AND WITHOUT TRUNK LINKS
+
+SECURITY PRACTICE
+├── THREAT AND VULNERABILITY CONCEPTS
+├── NETWORK SPOOFING AND SNIFFING
+├── WEB AND SOCIAL ATTACKS
+└── MITRE ATT&CK AND SECURITY TOOLS
+
+TOOLS AND DOCUMENTATION
+├── WIRESHARK TRAFFIC ANALYSIS
+├── NIRSOFT NETWORK UTILITIES
+├── PRACTICAL REPORT WRITING
+└── PROFESSIONAL PORTFOLIO ORGANIZATION
+```
+
 ## PORTFOLIO AT A GLANCE
 
 | AREA | WORK COMPLETED |
